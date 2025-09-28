@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Modern Sanat Galerisi - Çağdaş sanat, tasarımcı koleksiyonları ve özel sergiler. Türkiye'nin öncü sanat platformu.">
+<meta name="keywords" content="modern sanat, çağdaş sanat, sanat galerisi, tasarımcı koleksiyonları, sanat eserleri, istanbul">
+<meta name="author" content="Modern Sanat Galerisi">
+<meta property="og:title" content="Modern Sanat Galerisi">
+<meta property="og:description" content="Çağdaş sanat ve tasarımcı koleksiyonlarının buluşma noktası">
+<meta property="og:image" content="https://readdy.ai/api/search-image?query=modern%20art%20gallery%20logo%20with%20sophisticated%20design&width=200&height=200&seq=logo&orientation=squarish">
+<meta property="og:url" content="https://modernsanatgalerisi.com">
+<title>Modern Sanat Galerisi | Çağdaş Sanat ve Tasarımcı Koleksiyonları</title>
+<link rel="canonical" href="https://modernsanatgalerisi.com">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<link rel="icon" href="Yaka&Co.ico" type="image/x-icon">
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#1f2937',
+secondary: '#6b7280'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+@media (max-width: 768px) {
+.max-w-7xl {
+padding-left: 1rem;
+padding-right: 1rem;
+}
+.grid-cols-2 {
+grid-template-columns: 1fr;
+}
+.text-4xl {
+font-size: 2rem;
+}
+.py-20 {
+padding-top: 4rem;
+padding-bottom: 4rem;
+}
+.hero-slider {
+height: calc(100vh - 4rem);
+}
+}
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+@keyframes slideIn {
+from {
+opacity: 0;
+transform: translateX(-20px);
+}
+to {
+opacity: 1;
+transform: translateX(0);
+}
+}
+.animate-fadeInUp {
+animation: fadeInUp 0.6s ease-out;
+}
+.animate-slideIn {
+animation: slideIn 0.6s ease-out;
+}
+.artwork-card {
+opacity: 0;
+transform: translateY(20px);
+transition: all 0.6s ease-out;
+}
+.artwork-card.visible {
+opacity: 1;
+transform: translateY(0);
+}
+.hover-scale {
+transition: transform 0.3s ease;
+}
+.hover-scale:hover {
+transform: scale(1.05);
+}
+.header-transparent {
+transition: all 0.3s ease;
+}
+.header-opaque {
+background-color: rgba(255, 255, 255, 0.95);
+backdrop-filter: blur(10px);
+}
+.smooth-scroll {
+scroll-behavior: smooth;
+}
+.masonry-grid {
+column-count: 3;
+column-gap: 1.5rem;
+break-inside: avoid;
+}
+@media (max-width: 768px) {
+.masonry-grid {
+column-count: 1;
+}
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+.masonry-grid {
+column-count: 2;
+}
+}
+.artwork-card {
+break-inside: avoid;
+margin-bottom: 1.5rem;
+transition: all 0.3s ease;
+}
+.artwork-card:hover {
+transform: translateY(-5px);
+}
+.hero-slider {
+transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.loading-animation {
+animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes pulse {
+0%, 100% {
+opacity: 1;
+}
+50% {
+opacity: .5;
+}
+}
+.fade-in {
+animation: fadeIn 0.6s ease-in;
+}
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+</style>
+</head>
+<body class="bg-white text-gray-900 smooth-scroll">
+<header class="fixed top-0 left-0 right-0 z-50 header-transparent" id="header">
+<nav class="px-6 py-4">
+<div class="flex items-center justify-between max-w-7xl mx-auto">
+<div class="flex items-center">
+<a href="/" class="flex items-center space-x-2">
+<img src="https://readdy.ai/api/search-image?query=modern%20art%20gallery%20logo%20with%20sophisticated%20design%2C%20minimalist%20style&width=40&height=40&seq=logo&orientation=squarish" alt="Modern Sanat Galerisi Logo" class="w-10 h-10">
+<h1 class="text-2xl font-['Pacifico'] text-primary">Modern Sanat</h1>
+</a>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a href="#collections" class="nav-link text-gray-700 hover:text-primary transition-colors">Koleksiyonlar</a>
+<a href="#artists" class="nav-link text-gray-700 hover:text-primary transition-colors">Sanatçılar</a>
+<a href="#exhibitions" class="nav-link text-gray-700 hover:text-primary transition-colors">Sergiler</a>
+<a href="#about" class="nav-link text-gray-700 hover:text-primary transition-colors">Hakkımızda</a>
+</div>
+<div class="flex items-center space-x-4">
+<button id="search-btn" class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-full transition-colors">
+<i class="ri-search-line text-xl"></i>
+</button>
+<div class="relative" id="cart-container">
+<button id="cart-btn" class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-full transition-colors">
+<i class="ri-shopping-cart-line text-xl"></i>
+<span id="cart-count" class="absolute -top-1 -right-1 w-5 h-5 bg-red-500 text-white text-xs rounded-full flex items-center justify-center transform scale-0 transition-transform">0</span>
+</button>
+<div id="cart-dropdown" class="hidden absolute right-0 mt-2 w-80 bg-white rounded-lg shadow-xl z-50">
+<div class="p-4">
+<h3 class="text-lg font-medium text-primary mb-4">Sepetim</h3>
+<div id="cart-items" class="space-y-4 max-h-60 overflow-y-auto"></div>
+<div class="border-t border-gray-100 mt-4 pt-4">
+<div class="flex justify-between text-primary mb-4">
+<span class="font-medium">Toplam:</span>
+<span id="cart-total" class="font-medium">₺0</span>
+</div>
+<button class="w-full bg-primary text-white px-4 py-2 !rounded-button hover:bg-gray-800 transition-colors">
+Sepete Git
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="relative" id="profile-container">
+<button id="profile-btn" class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-full transition-colors">
+<i class="ri-user-line text-xl"></i>
+</button>
+<div id="profile-dropdown" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-lg shadow-xl z-50">
+<div class="p-4">
+<div id="profile-content">
+<div class="text-center py-4">
+<button id="login-btn" class="w-full bg-primary text-white px-4 py-2 !rounded-button hover:bg-gray-800 transition-colors mb-2">Giriş Yap</button>
+<button id="register-btn" class="w-full border border-primary text-primary px-4 py-2 !rounded-button hover:bg-gray-50 transition-colors">Üye Ol</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="search-container" class="hidden absolute top-full left-0 right-0 bg-white shadow-lg border-t border-gray-100 p-4">
+<div class="max-w-7xl mx-auto relative">
+<div class="relative">
+<input type="text" id="search-input" placeholder="Koleksiyonlarda ara..." class="w-full px-12 py-3 border-none !rounded-button text-sm focus:outline-none bg-gray-50">
+<i class="ri-search-line absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+<button id="search-close" class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600">
+<i class="ri-close-line"></i>
+</button>
+</div>
+<div id="search-results" class="hidden absolute top-full left-0 right-0 bg-white shadow-lg rounded-lg mt-2 max-h-96 overflow-y-auto">
+<div class="p-4">
+<div id="results-content"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="md:hidden w-10 h-10 flex items-center justify-center" id="mobile-menu-btn">
+<i class="ri-menu-line text-xl"></i>
+</button>
+</div>
+</div>
+</nav>
+<div class="md:hidden bg-white shadow-lg hidden" id="mobile-menu">
+<div class="px-6 py-4 space-y-4">
+<a href="#collections" class="nav-link block text-gray-700 hover:text-primary transition-colors">Koleksiyonlar</a>
+<a href="#artists" class="nav-link block text-gray-700 hover:text-primary transition-colors">Sanatçılar</a>
+<a href="#exhibitions" class="nav-link block text-gray-700 hover:text-primary transition-colors">Sergiler</a>
+<a href="#about" class="nav-link block text-gray-700 hover:text-primary transition-colors">Hakkımızda</a>
+</div>
+</div>
+</header>
+<section class="relative h-screen overflow-hidden">
+<div class="hero-slider flex h-full" id="hero-slider">
+<div class="min-w-full h-full relative">
+<div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent z-10"></div>
+<img src="https://readdy.ai/api/search-image?query=modern%20abstract%20art%20gallery%20interior%20with%20contemporary%20paintings%20on%20white%20walls%2C%20minimalist%20design%2C%20soft%20natural%20lighting%2C%20sophisticated%20atmosphere%2C%20clean%20architectural%20lines%2C%20artistic%20ambiance&width=1920&height=1080&seq=hero1&orientation=landscape"
+alt="Modern Sanat Eseri" class="w-full h-full object-cover object-top">
+<div class="absolute inset-0 flex items-center z-20">
+<div class="w-full px-6 md:px-12 lg:px-20">
+<div class="max-w-2xl">
+<h2 class="text-4xl md:text-6xl font-light text-primary mb-6 leading-tight">Sanatın Yeni Boyutu</h2>
+<p class="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">Çağdaş sanatın en seçkin eserlerini keşfedin. Dünya çapında tanınmış sanatçıların benzersiz koleksiyonları.</p>
+<a href="#collections" class="inline-block bg-primary text-white px-8 py-4 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap">
+Koleksiyonu Keşfet
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="min-w-full h-full relative">
+<div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent z-10"></div>
+<img src="https://readdy.ai/api/search-image?query=elegant%20fashion%20boutique%20interior%20with%20designer%20clothing%20displays%2C%20modern%20minimalist%20aesthetic%2C%20luxury%20retail%20environment%2C%20sophisticated%20lighting%2C%20contemporary%20art%20pieces%20on%20walls&width=1920&height=1080&seq=hero2&orientation=landscape"
+alt="Tasarımcı Koleksiyonu" class="w-full h-full object-cover object-top">
+<div class="absolute inset-0 flex items-center z-20">
+<div class="w-full px-6 md:px-12 lg:px-20">
+<div class="max-w-2xl">
+<h2 class="text-4xl md:text-6xl font-light text-primary mb-6 leading-tight">Tasarımcı Koleksiyonları</h2>
+<p class="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">Yüksek kaliteli moda ürünleri ve özel tasarımcı parçalarıyla stilinizi yansıtın.</p>
+<button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap">
+Moda Koleksiyonu
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3 z-30">
+<button class="w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity slider-dot active" data-slide="0"></button>
+<button class="w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity slider-dot" data-slide="1"></button>
+</div>
+</section>
+<section id="collections" class="py-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h3 class="text-3xl md:text-4xl font-light text-primary mb-4">Öne Çıkan Koleksiyonlar</h3>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Sanatın ve modanın buluştuğu özel koleksiyonlarımızı keşfedin</p>
+</div>
+<div class="flex flex-wrap justify-center gap-4 mb-12">
+<button class="px-6 py-3 bg-primary text-white !rounded-button whitespace-nowrap filter-btn active" data-filter="all">Tümü</button>
+<button class="px-6 py-3 bg-gray-100 text-gray-700 !rounded-button hover:bg-gray-200 transition-colors whitespace-nowrap filter-btn" data-filter="sanat">Sanat Eserleri</button>
+<button class="px-6 py-3 bg-gray-100 text-gray-700 !rounded-button hover:bg-gray-200 transition-colors whitespace-nowrap filter-btn" data-filter="moda">Moda</button>
+<button class="px-6 py-3 bg-gray-100 text-gray-700 !rounded-button hover:bg-gray-200 transition-colors whitespace-nowrap filter-btn" data-filter="aksesuar">Aksesuarlar</button>
+</div>
+<div class="masonry-grid" id="artwork-grid">
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="sanat">
+<img src="https://readdy.ai/api/search-image?query=contemporary%20abstract%20painting%20with%20vibrant%20colors%20on%20white%20canvas%2C%20modern%20art%20piece%20displayed%20in%20gallery%20setting%2C%20artistic%20brushstrokes%2C%20sophisticated%20composition&width=400&height=500&seq=art1&orientation=portrait"
+alt="Soyut Sanat Eseri" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Renkli Soyutlama</h4>
+<p class="text-gray-600 mb-3">Elif Kaya</p>
+<p class="text-2xl font-light text-primary">₺15.500</p>
+</div>
+</div>
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="moda">
+<img src="https://readdy.ai/api/search-image?query=luxury%20designer%20dress%20on%20mannequin%20in%20elegant%20boutique%20setting%2C%20high-end%20fashion%20piece%2C%20sophisticated%20tailoring%2C%20modern%20minimalist%20display&width=400&height=600&seq=fashion1&orientation=portrait"
+alt="Tasarımcı Elbise" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Minimalist Elbise</h4>
+<p class="text-gray-600 mb-3">Ayşe Demir Koleksiyonu</p>
+<p class="text-2xl font-light text-primary">₺3.200</p>
+</div>
+</div>
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="sanat">
+<img src="https://readdy.ai/api/search-image?query=modern%20sculpture%20made%20of%20metal%20and%20glass%2C%20contemporary%20art%20piece%20in%20gallery%20space%2C%20artistic%20lighting%2C%20minimalist%20aesthetic%2C%20sophisticated%20design&width=400&height=450&seq=art2&orientation=portrait"
+alt="Modern Heykel" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Geometrik Form</h4>
+<p class="text-gray-600 mb-3">Mehmet Özkan</p>
+<p class="text-2xl font-light text-primary">₺28.000</p>
+</div>
+</div>
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="aksesuar">
+<img src="https://readdy.ai/api/search-image?query=luxury%20designer%20handbag%20made%20of%20premium%20leather%2C%20elegant%20craftsmanship%2C%20sophisticated%20design%2C%20boutique%20display%20setting%2C%20high-end%20fashion%20accessory&width=400&height=400&seq=accessory1&orientation=squarish"
+alt="Tasarımcı Çanta" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Deri El Çantası</h4>
+<p class="text-gray-600 mb-3">Zeynep Artisan</p>
+<p class="text-2xl font-light text-primary">₺1.850</p>
+</div>
+</div>
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="moda">
+<img src="https://readdy.ai/api/search-image?query=elegant%20designer%20jacket%20hanging%20in%20luxury%20boutique%2C%20high-quality%20tailoring%2C%20sophisticated%20fashion%20piece%2C%20modern%20retail%20environment&width=400&height=550&seq=fashion2&orientation=portrait"
+alt="Tasarımcı Ceket" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Klasik Blazer</h4>
+<p class="text-gray-600 mb-3">Can Moda Atölyesi</p>
+<p class="text-2xl font-light text-primary">₺2.750</p>
+</div>
+</div>
+<div class="artwork-card bg-white shadow-lg rounded-lg overflow-hidden" data-category="sanat">
+<img src="https://readdy.ai/api/search-image?query=contemporary%20photography%20artwork%20framed%20on%20gallery%20wall%2C%20artistic%20black%20and%20white%20composition%2C%20modern%20art%20exhibition%2C%20sophisticated%20presentation&width=400&height=480&seq=art3&orientation=portrait"
+alt="Fotoğraf Sanatı" class="w-full h-auto object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Kentsel Perspektif</h4>
+<p class="text-gray-600 mb-3">Deniz Fotoğraf</p>
+<p class="text-2xl font-light text-primary">₺4.500</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="artists" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h3 class="text-3xl md:text-4xl font-light text-primary mb-4">Öne Çıkan Sanatçılar</h3>
+<p class="text-lg text-gray-600">Koleksiyonumuzdaki yetenekli sanatçıları tanıyın</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20contemporary%20artist%20in%20modern%20studio%2C%20creative%20person%2C%20artistic%20environment%2C%20sophisticated%20lighting%2C%20gallery%20setting&width=300&height=300&seq=artist1&orientation=squarish"
+alt="Sanatçı Portresi" class="w-24 h-24 rounded-full mx-auto mb-6 object-cover object-top">
+<h4 class="text-xl font-medium text-primary mb-2">Elif Kaya</h4>
+<p class="text-gray-600 mb-4">Soyut Ressam</p>
+<p class="text-sm text-gray-500">15 yıllık deneyimi ile çağdaş sanatın öncü isimlerinden. Eserleri dünya çapında sergileniyor.</p>
+</div>
+<div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20fashion%20designer%20in%20elegant%20atelier%2C%20creative%20professional%2C%20sophisticated%20workspace%2C%20modern%20design%20studio&width=300&height=300&seq=designer1&orientation=squarish"
+alt="Tasarımcı Portresi" class="w-24 h-24 rounded-full mx-auto mb-6 object-cover object-top">
+<h4 class="text-xl font-medium text-primary mb-2">Ayşe Demir</h4>
+<p class="text-gray-600 mb-4">Moda Tasarımcısı</p>
+<p class="text-sm text-gray-500">Minimalist ve sürdürülebilir moda anlayışıyla tanınan, uluslararası ödüllü tasarımcı.</p>
+</div>
+<div class="bg-white rounded-lg p-8 text-center shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20contemporary%20sculptor%20in%20modern%20art%20studio%2C%20artistic%20creator%2C%20sophisticated%20workshop%20environment%2C%20creative%20professional&width=300&height=300&seq=artist2&orientation=squarish"
+alt="Heykeltıraş Portresi" class="w-24 h-24 rounded-full mx-auto mb-6 object-cover object-top">
+<h4 class="text-xl font-medium text-primary mb-2">Mehmet Özkan</h4>
+<p class="text-gray-600 mb-4">Heykeltıraş</p>
+<p class="text-sm text-gray-500">Geometrik formlar ve modern malzemelerle çalışan, çağdaş heykelin yenilikçi temsilcisi.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exhibitions" class="py-20 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h3 class="text-3xl md:text-4xl font-light text-primary mb-4">Güncel Sergiler</h3>
+<p class="text-lg text-gray-600 max-w-2xl mx-auto">Çağdaş sanatın en etkileyici sergilerini keşfedin</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=modern%20art%20gallery%20exhibition%20space%20with%20contemporary%20artworks%20displayed%20on%20white%20walls%2C%20sophisticated%20lighting%2C%20minimalist%20interior%20design%2C%20artistic%20atmosphere&width=600&height=400&seq=exhibition1&orientation=landscape"
+alt="Sergi 1" class="w-full h-64 object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Sınırların Ötesinde</h4>
+<p class="text-gray-600 mb-4">15 Ağustos - 30 Eylül 2025</p>
+<p class="text-sm text-gray-500 mb-4">Çağdaş Türk sanatçılarının sınırları zorlayan eserleri bu özel sergide buluşuyor.</p>
+<button class="w-full bg-primary text-white px-6 py-3 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap exhibition-details-btn" data-exhibition="1">
+Detayları Görüntüle
+</button>
+</div>
+</div>
+<div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=contemporary%20sculpture%20exhibition%20in%20modern%20gallery%20space%2C%20artistic%20installations%2C%20clean%20white%20walls%2C%20professional%20gallery%20lighting&width=600&height=400&seq=exhibition2&orientation=landscape"
+alt="Sergi 2" class="w-full h-64 object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Form ve Boşluk</h4>
+<p class="text-gray-600 mb-4">1 Eylül - 15 Ekim 2025</p>
+<p class="text-sm text-gray-500 mb-4">Modern heykelin ustalarından seçkin eserler ve enstalasyonlar.</p>
+<button class="w-full bg-primary text-white px-6 py-3 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap exhibition-details-btn" data-exhibition="2">
+Detayları Görüntüle
+</button>
+</div>
+</div>
+<div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=digital%20art%20exhibition%20in%20contemporary%20gallery%20space%2C%20high-tech%20displays%2C%20modern%20multimedia%20installations%2C%20innovative%20art%20presentation&width=600&height=400&seq=exhibition3&orientation=landscape"
+alt="Sergi 3" class="w-full h-64 object-cover object-top">
+<div class="p-6">
+<h4 class="text-xl font-medium text-primary mb-2">Dijital Çağın İzleri</h4>
+<p class="text-gray-600 mb-4">20 Eylül - 5 Kasım 2025</p>
+<p class="text-sm text-gray-500 mb-4">Dijital sanat ve yeni medya eserlerinin interaktif sergisi.</p>
+<button class="w-full bg-primary text-white px-6 py-3 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap exhibition-details-btn" data-exhibition="3">
+Detayları Görüntüle
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<h3 class="text-3xl md:text-4xl font-light text-primary mb-6">Modern Sanat Galerisi Hakkında</h3>
+<p class="text-lg text-gray-600 mb-6">2010 yılından bu yana çağdaş sanatın öncü platformlarından biri olarak hizmet veriyoruz. Amacımız, yenilikçi sanat eserlerini sanatseverlerle buluşturmak ve kültür-sanat dünyasına katkıda bulunmak.</p>
+<p class="text-lg text-gray-600 mb-8">Galerimiz, ulusal ve uluslararası sanatçıların eserlerine ev sahipliği yaparak, Türkiye'nin sanat sahnesinde önemli bir rol oynamaktadır.</p>
+<div class="grid grid-cols-2 gap-6">
+<div class="text-center">
+<p class="text-3xl font-light text-primary mb-2">500+</p>
+<p class="text-gray-600">Sergilenen Eser</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-light text-primary mb-2">50+</p>
+<p class="text-gray-600">Sanatçı</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-light text-primary mb-2">100+</p>
+<p class="text-gray-600">Sergi</p>
+</div>
+<div class="text-center">
+<p class="text-3xl font-light text-primary mb-2">15+</p>
+<p class="text-gray-600">Yıllık Deneyim</p>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<img src="https://readdy.ai/api/search-image?query=modern%20art%20gallery%20interior%20with%20high%20ceilings%2C%20natural%20light%2C%20contemporary%20artworks%20displayed%2C%20sophisticated%20architectural%20design%2C%20minimalist%20space&width=800&height=600&seq=about&orientation=landscape"
+alt="Galeri İç Mekan" class="w-full h-auto rounded-lg shadow-xl">
+</div>
+</div>
+</div>
+</section>
+<section class="py-20">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<h3 class="text-3xl md:text-4xl font-light text-primary mb-8">Özel Koleksiyonlardan Haberdar Olun</h3>
+<p class="text-lg text-gray-600 mb-12">Yeni eserler, özel sergiler ve tasarımcı koleksiyonları hakkında ilk siz öğrenin.</p>
+<div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input type="email" placeholder="E-posta adresiniz"
+class="w-full md:flex-1 px-6 py-4 border border-gray-300 rounded-button text-sm focus:outline-none focus:border-primary transition-colors">
+<button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap">
+Abone Ol
+</button>
+</div>
+</div>
+</section>
+<footer class="bg-primary text-white py-16">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h4 class="text-xl font-['Pacifico'] mb-6">logo</h4>
+<p class="text-gray-300 mb-6">Sanat ve modanın buluştuğu özel platform. Yüksek kaliteli eserler ve tasarımcı koleksiyonları.</p>
+<div class="flex space-x-4">
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-700 rounded-full hover:bg-gray-600 transition-colors">
+<i class="ri-facebook-fill"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-700 rounded-full hover:bg-gray-600 transition-colors">
+<i class="ri-instagram-line"></i>
+</a>
+<a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-700 rounded-full hover:bg-gray-600 transition-colors">
+<i class="ri-twitter-line"></i>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-lg font-medium mb-6">Kategoriler</h5>
+<ul class="space-y-3 text-gray-300">
+<li><a href="#" class="hover:text-white transition-colors">Sanat Eserleri</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Moda Koleksiyonları</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Aksesuarlar</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Özel Sergiler</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-medium mb-6">Hizmetler</h5>
+<ul class="space-y-3 text-gray-300">
+<li><a href="#" class="hover:text-white transition-colors">Sanat Danışmanlığı</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Özel Siparişler</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Kurumsal Satışlar</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Sanat Yatırımı</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-lg font-medium mb-6">İletişim</h5>
+<ul class="space-y-3 text-gray-300">
+<li class="flex items-center">
+<i class="ri-phone-line mr-3"></i>
++90 212 555 0123
+</li>
+<li class="flex items-center">
+<i class="ri-mail-line mr-3"></i>
+info@modernsanatgalerisi.com
+</li>
+<li class="flex items-start">
+<i class="ri-map-pin-line mr-3 mt-1"></i>
+Nişantaşı, Teşvikiye Cd. No:42<br>
+34365 Şişli/İstanbul
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+<p class="text-gray-300 text-sm text-center md:text-left mb-4 md:mb-0">© 2025 Modern Sanat Galerisi. Tüm hakları saklıdır.</p>
+<div class="flex flex-wrap justify-center md:justify-end gap-4 md:gap-6">
+<a href="#" class="text-gray-300 hover:text-white text-sm transition-colors">Gizlilik Politikası</a>
+<a href="#" class="text-gray-300 hover:text-white text-sm transition-colors">Kullanım Şartları</a>
+<a href="#" class="text-gray-300 hover:text-white text-sm transition-colors">İade Politikası</a>
+</div>
+</div>
+</div>
+</footer>
+<script id="header-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const header = document.getElementById('header');
+window.addEventListener('scroll', function() {
+if (window.scrollY > 100) {
+header.classList.add('header-opaque');
+} else {
+header.classList.remove('header-opaque');
+}
+});
+});
+</script>
+<script id="cart-system">
+document.addEventListener('DOMContentLoaded', function() {
+const cartBtn = document.getElementById('cart-btn');
+const cartDropdown = document.getElementById('cart-dropdown');
+const cartItems = document.getElementById('cart-items');
+const cartCount = document.getElementById('cart-count');
+const cartTotal = document.getElementById('cart-total');
+let cart = [];
+function updateCart() {
+cartItems.innerHTML = cart.map(item => `
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-cover rounded">
+<div>
+<h4 class="text-sm font-medium text-primary">${item.name}</h4>
+<p class="text-sm text-gray-500">${item.price}</p>
+</div>
+</div>
+<button class="text-red-500 hover:text-red-600" onclick="removeFromCart('${item.id}')">
+<i class="ri-delete-bin-line"></i>
+</button>
+</div>
+`).join('');
+cartCount.textContent = cart.length;
+cartCount.style.transform = cart.length > 0 ? 'scale(1)' : 'scale(0)';
+const total = cart.reduce((sum, item) => sum + parseFloat(item.price.replace('₺', '').replace(',', '')), 0);
+cartTotal.textContent = `₺${total.toLocaleString('tr-TR')}`;
+}
+window.addToCart = function(id, name, price, image) {
+cart.push({id, name, price, image});
+updateCart();
+};
+window.removeFromCart = function(id) {
+cart = cart.filter(item => item.id !== id);
+updateCart();
+};
+cartBtn.addEventListener('click', () => {
+cartDropdown.classList.toggle('hidden');
+});
+document.addEventListener('click', (e) => {
+if (!cartContainer.contains(e.target)) {
+cartDropdown.classList.add('hidden');
+}
+});
+});
+</script>
+<script id="profile-system">
+document.addEventListener('DOMContentLoaded', function() {
+const profileBtn = document.getElementById('profile-btn');
+const profileDropdown = document.getElementById('profile-dropdown');
+const loginBtn = document.getElementById('login-btn');
+const registerBtn = document.getElementById('register-btn');
+profileBtn.addEventListener('click', () => {
+profileDropdown.classList.toggle('hidden');
+});
+document.addEventListener('click', (e) => {
+if (!profileContainer.contains(e.target)) {
+profileDropdown.classList.add('hidden');
+}
+});
+loginBtn.addEventListener('click', () => {
+// Login modal implementation
+});
+registerBtn.addEventListener('click', () => {
+// Register modal implementation
+});
+});
+</script>
+<script id="animation-system">
+document.addEventListener('DOMContentLoaded', function() {
+const artworkCards = document.querySelectorAll('.artwork-card');
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('visible');
+}
+});
+}, {
+threshold: 0.1
+});
+artworkCards.forEach(card => {
+observer.observe(card);
+});
+});
+</script>
+<script id="navigation-system">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const navLinks = document.querySelectorAll('.nav-link');
+const searchBtn = document.getElementById('search-btn');
+const searchContainer = document.getElementById('search-container');
+const searchInput = document.getElementById('search-input');
+const searchClose = document.getElementById('search-close');
+const searchResults = document.getElementById('search-results');
+const resultsContent = document.getElementById('results-content');
+const searchData = {
+artworks: [
+{ name: 'Renkli Soyutlama', artist: 'Elif Kaya', category: 'Sanat' },
+{ name: 'Geometrik Form', artist: 'Mehmet Özkan', category: 'Sanat' },
+{ name: 'Kentsel Perspektif', artist: 'Deniz Fotoğraf', category: 'Sanat' }
+],
+fashion: [
+{ name: 'Minimalist Elbise', designer: 'Ayşe Demir', category: 'Moda' },
+{ name: 'Klasik Blazer', designer: 'Can Moda Atölyesi', category: 'Moda' }
+],
+accessories: [
+{ name: 'Deri El Çantası', designer: 'Zeynep Artisan', category: 'Aksesuar' }
+],
+artists: [
+{ name: 'Elif Kaya', specialty: 'Soyut Ressam' },
+{ name: 'Ayşe Demir', specialty: 'Moda Tasarımcısı' },
+{ name: 'Mehmet Özkan', specialty: 'Heykeltıraş' }
+]
+};
+function performSearch(query) {
+if (!query) {
+searchResults.classList.add('hidden');
+return;
+}
+query = query.toLowerCase();
+let results = [];
+searchData.artworks.forEach(item => {
+if (item.name.toLowerCase().includes(query) || item.artist.toLowerCase().includes(query)) {
+results.push(`<div class="p-3 hover:bg-gray-50 cursor-pointer">
+<div class="font-medium text-primary">${item.name}</div>
+<div class="text-sm text-gray-500">${item.artist} • ${item.category}</div>
+</div>`);
+}
+});
+searchData.fashion.concat(searchData.accessories).forEach(item => {
+if (item.name.toLowerCase().includes(query) || item.designer.toLowerCase().includes(query)) {
+results.push(`<div class="p-3 hover:bg-gray-50 cursor-pointer">
+<div class="font-medium text-primary">${item.name}</div>
+<div class="text-sm text-gray-500">${item.designer} • ${item.category}</div>
+</div>`);
+}
+});
+searchData.artists.forEach(item => {
+if (item.name.toLowerCase().includes(query)) {
+results.push(`<div class="p-3 hover:bg-gray-50 cursor-pointer">
+<div class="font-medium text-primary">${item.name}</div>
+<div class="text-sm text-gray-500">${item.specialty}</div>
+</div>`);
+}
+});
+if (results.length > 0) {
+resultsContent.innerHTML = results.join('<div class="border-b border-gray-100"></div>');
+searchResults.classList.remove('hidden');
+} else {
+resultsContent.innerHTML = '<div class="p-3 text-gray-500">Sonuç bulunamadı</div>';
+searchResults.classList.remove('hidden');
+}
+}
+searchBtn.addEventListener('click', () => {
+searchContainer.classList.remove('hidden');
+searchInput.focus();
+});
+searchClose.addEventListener('click', () => {
+searchContainer.classList.add('hidden');
+searchResults.classList.add('hidden');
+searchInput.value = '';
+});
+searchInput.addEventListener('input', (e) => {
+performSearch(e.target.value.trim());
+});
+document.addEventListener('click', (e) => {
+if (!searchContainer.contains(e.target) && !searchBtn.contains(e.target)) {
+searchContainer.classList.add('hidden');
+searchResults.classList.add('hidden');
+searchInput.value = '';
+}
+});
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+navLinks.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetSection = document.querySelector(targetId);
+if (targetSection) {
+const headerHeight = document.querySelector('header').offsetHeight;
+const targetPosition = targetSection.offsetTop - headerHeight;
+window.scrollTo({
+top: targetPosition,
+behavior: 'smooth'
+});
+if (!this.classList.contains('md:hidden')) {
+mobileMenu.classList.add('hidden');
+}
+}
+});
+});
+});
+</script>
+<script id="hero-slider">
+document.addEventListener('DOMContentLoaded', function() {
+const slider = document.getElementById('hero-slider');
+const dots = document.querySelectorAll('.slider-dot');
+let currentSlide = 0;
+const totalSlides = 2;
+function goToSlide(slideIndex) {
+currentSlide = slideIndex;
+slider.style.transform = `translateX(-${slideIndex * 100}%)`;
+dots.forEach((dot, index) => {
+if (index === slideIndex) {
+dot.classList.add('active');
+dot.style.opacity = '1';
+} else {
+dot.classList.remove('active');
+dot.style.opacity = '0.5';
+}
+});
+}
+dots.forEach((dot, index) => {
+dot.addEventListener('click', () => goToSlide(index));
+});
+setInterval(() => {
+currentSlide = (currentSlide + 1) % totalSlides;
+goToSlide(currentSlide);
+}, 5000);
+});
+</script>
+<div id="exhibition-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+<div class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white rounded-lg w-11/12 max-w-2xl max-h-90vh overflow-y-auto">
+<div class="p-6">
+<button class="absolute top-4 right-4 text-gray-400 hover:text-gray-600" id="close-modal">
+<i class="ri-close-line text-2xl"></i>
+</button>
+<div id="exhibition-content"></div>
+</div>
+</div>
+</div>
+<script id="exhibition-system">
+document.addEventListener('DOMContentLoaded', function() {
+const modal = document.getElementById('exhibition-modal');
+const modalContent = document.getElementById('exhibition-content');
+const closeModal = document.getElementById('close-modal');
+const exhibitionButtons = document.querySelectorAll('.exhibition-details-btn');
+const exhibitionDetails = {
+'1': {
+title: 'Sınırların Ötesinde',
+date: '15 Ağustos - 30 Eylül 2025',
+description: 'Bu özel sergi, çağdaş Türk sanatının en yenilikçi eserlerini bir araya getiriyor. Farklı disiplinlerden sanatçıların sınırları zorlayan çalışmaları, geleneksel ve modern sanatın kesişim noktasında buluşuyor.',
+artists: ['Elif Kaya', 'Mehmet Özkan', 'Ayşe Demir'],
+events: [
+{date: '15 Ağustos', title: 'Açılış Resepsiyonu'},
+{date: '25 Ağustos', title: 'Sanatçı Konuşması'},
+{date: '10 Eylül', title: 'Workshop'}
+]
+},
+'2': {
+title: 'Form ve Boşluk',
+date: '1 Eylül - 15 Ekim 2025',
+description: 'Modern heykelin öncü isimlerinin eserleri, form ve boşluk kavramlarını yeniden yorumluyor. Sergi, üç boyutlu sanatın güncel yaklaşımlarını ve malzeme kullanımındaki yenilikleri keşfediyor.',
+artists: ['Can Yılmaz', 'Zeynep Kaya', 'Ali Öztürk'],
+events: [
+{date: '1 Eylül', title: 'Sergi Açılışı'},
+{date: '15 Eylül', title: 'Küratör Turu'},
+{date: '1 Ekim', title: 'Panel Tartışması'}
+]
+},
+'3': {
+title: 'Dijital Çağın İzleri',
+date: '20 Eylül - 5 Kasım 2025',
+description: 'Dijital sanat ve yeni medya eserlerinin interaktif sergisi, teknoloji ve sanatın kesişiminde yeni deneyimler sunuyor. NFT koleksiyonları, artırılmış gerçeklik enstalasyonları ve video mapping projeleri.',
+artists: ['Deniz Tech', 'Berk Digital', 'Selin Art'],
+events: [
+{date: '20 Eylül', title: 'Teknoloji ve Sanat Açılışı'},
+{date: '5 Ekim', title: 'NFT Workshop'},
+{date: '20 Ekim', title: 'Dijital Sanat Semineri'}
+]
+}
+};
+exhibitionButtons.forEach(button => {
+button.addEventListener('click', function() {
+const exhibitionId = this.dataset.exhibition;
+const exhibition = exhibitionDetails[exhibitionId];
+let content = `
+<h3 class="text-2xl font-medium text-primary mb-4">${exhibition.title}</h3>
+<p class="text-gray-600 mb-6">${exhibition.date}</p>
+<p class="text-gray-700 mb-6">${exhibition.description}</p>
+<h4 class="text-lg font-medium text-primary mb-3">Sanatçılar</h4>
+<ul class="mb-6">
+${exhibition.artists.map(artist => `<li class="text-gray-600 mb-2">• ${artist}</li>`).join('')}
+</ul>
+<h4 class="text-lg font-medium text-primary mb-3">Etkinlik Programı</h4>
+<ul class="mb-6">
+${exhibition.events.map(event => `
+<li class="mb-3">
+<span class="text-primary font-medium">${event.date}</span>
+<p class="text-gray-600">${event.title}</p>
+</li>
+`).join('')}
+</ul>
+<button class="bg-primary text-white px-6 py-3 !rounded-button hover:bg-gray-800 transition-colors whitespace-nowrap w-full">
+Bilet Al
+</button>
+`;
+modalContent.innerHTML = content;
+modal.classList.remove('hidden');
+});
+});
+closeModal.addEventListener('click', function() {
+modal.classList.add('hidden');
+});
+modal.addEventListener('click', function(e) {
+if (e.target === modal) {
+modal.classList.add('hidden');
+}
+});
+});
+</script>
+<script id="filter-system">
+document.addEventListener('DOMContentLoaded', function() {
+const filterBtns = document.querySelectorAll('.filter-btn');
+const artworkCards = document.querySelectorAll('.artwork-card');
+filterBtns.forEach(btn => {
+btn.addEventListener('click', function() {
+const filter = this.dataset.filter;
+filterBtns.forEach(b => {
+b.classList.remove('active', 'bg-primary', 'text-white');
+b.classList.add('bg-gray-100', 'text-gray-700');
+});
+this.classList.add('active', 'bg-primary', 'text-white');
+this.classList.remove('bg-gray-100', 'text-gray-700');
+artworkCards.forEach(card => {
+if (filter === 'all' || card.dataset.category === filter) {
+card.style.display = 'block';
+card.classList.add('fade-in');
+} else {
+card.style.display = 'none';
+card.classList.remove('fade-in');
+}
+});
+});
+});
+});
+</script>
+</body>
+</html>
